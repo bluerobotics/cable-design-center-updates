@@ -5,6 +5,6 @@
   "releaseUrl": "https://github.com/bluerobotics/cable-design-center/releases/tag/v0.1.0-test.8",
   "publishedAt": "2026-12-19T03:30:10Z",
   "prerelease": true,
-  "notes": "See the release page for the installer and the full changelog.",
+  "notes": "- **Tighter strand packing for any strand count.** Strands now fill rings around the centre in the smallest bundle that holds them, instead of leaving the leftovers on a sparse extra ring. 8 strands are now 1 + 7 (3.3 strand diameters across, was 5), 16 are 5 + 11 (4.7, was 5) and 26 are 2 + 9 + 15 (6.0, was 7). The note under the strand count in Properties shows the rings. Auto-pack uses the same layout for 8 or more matching cores.\n- **Simulations can run for 30 minutes** before they're stopped (was 10). Change the limit under **Time limit (min)** in the sidebar's **Simulation** section. If a run hits the limit, its job card says so.",
   "stable": null
 }
