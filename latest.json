@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "0.1.0-test.7",
-  "tag": "v0.1.0-test.7",
-  "releaseUrl": "https://github.com/bluerobotics/cable-design-center/releases/tag/v0.1.0-test.7",
-  "publishedAt": "2026-12-16T23:11:59Z",
+  "version": "0.1.0-test.8",
+  "tag": "v0.1.0-test.8",
+  "releaseUrl": "https://github.com/bluerobotics/cable-design-center/releases/tag/v0.1.0-test.8",
+  "publishedAt": "2026-12-19T03:30:10Z",
   "prerelease": true,
-  "notes": "- **Dimension tolerances.** In Properties, tick **Include tolerance** next to a strand, insulation, shield, jacket or filler dimension and it prints on the drawing, as `0.30 ± 0.05 mm` or, with **Symmetrical** unticked, `1.50 +0.15/-0.05 mm`. Insulated and jacket inner diameters can have one too. A jacket's outer diameter tolerance also fills in the overall diameter range. Tolerances never affect the geometry or simulation results.\n- **Conductors with different tolerances get their own rows.** If parts are the same except for their tolerances, a blue **?** on the sheet offers to make them all match, or to keep them as they are.\n- **Clearer markers on the drawing.** Hover over any marker to see what it means, or click to keep it open. Items that need review now show their choices instead of…",
+  "notes": "See the release page for the installer and the full changelog.",
   "stable": null
 }
